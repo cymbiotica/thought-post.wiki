@@ -1,1 +1,1 @@
-![Thought Post ERD](https://drive.google.com/open?id=1bw2Pv3zmLNDVE47FwmhQ2x8NhOPKYbTF)
+![thought-post-erd](https://user-images.githubusercontent.com/8163385/44343616-5e400300-a45c-11e8-8a9f-df8a18547310.png)
