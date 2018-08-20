@@ -1,0 +1,1 @@
+![Thought Post ERD](https://drive.google.com/open?id=1bw2Pv3zmLNDVE47FwmhQ2x8NhOPKYbTF)
